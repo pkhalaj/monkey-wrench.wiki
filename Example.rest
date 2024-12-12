@@ -1,5 +1,3 @@
-Example
-=======
 
 The animation below compares the retrieved radar reflectivity for the different model versions.
 
